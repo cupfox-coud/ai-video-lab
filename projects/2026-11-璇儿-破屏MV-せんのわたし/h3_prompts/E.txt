@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is the anime girl whose identity comes from <Picture 1>, <Picture 2>, <Picture 3>, and <Picture 4>; <Picture 1> is a character sheet used only to define her design and is never shown as a sheet. She has a pinkish-white chin-length bob with a small ahoge, short triangular furry animal ears on the sides of her head with fluffy white fur edges and pink inner ears, grey-green eyes, a red-and-white sphere hair ornament with a red X cross pattern on top of her head, long red patterned ribbons hanging on the image-right side of her head, a grey-green kimono-style robe with very wide white-trimmed sleeves, a pink inner garment, and a dark red sash with a bow.
+<Subject 2> is the rendering style and character model shown in <Picture 5>, <Picture 6>, and <Picture 7>, which are frames from earlier shots of the same animation: clean, delicate 2D anime animation with fine lineart, soft cel shading, subtle gradients, and the same face proportions.
+<Subject 3> is the background: a plain dark graphite background, a smooth deep green-grey gradient with no objects.
+<Video 1> is a weak reference for the animation's motion quality and pacing.
+<Audio 1>, <Audio 2>, and <Audio 3> are weak references for the musical mood.
+
+summary:
+[reference generation + audio reference] <Subject 1> whirls around in a full fierce turn, wide sleeves and red ribbons flaring in arcs, and lands in a sharp stance facing the camera. The look follows <Subject 2>; <Video 1> guides motion quality, and <Audio 1>, <Audio 2>, and <Audio 3> guide the mood.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - hairstyle, triangular furry ears, eye color, sphere ornament with red X, right-side red ribbons, robe colors, sleeves, and face design stay identical to the references.
+<Subject 2> (appears in [Shot 1]): fully_preserved - the same 2D anime rendering, lineart, shading, and face proportions are kept.
+<Subject 3> (appears in [Shot 1]): fully_preserved - the background stays as described with no added objects.
+<Video 1> (motion quality): weak_reference - only the smoothness and pacing of the animation are followed.
+<Audio 1>: weak_reference - only the general mood is followed.
+<Audio 2>: weak_reference - only the general texture is followed.
+<Audio 3>: weak_reference - only the general energy is followed.
+
+detailed_description:
+The target video is smooth, fluid 2D anime character animation matching <Subject 2>, with natural secondary motion in the hair, furry ears, sleeves, and ribbons.
+[Shot 1] A medium-wide shot frames <Subject 1> full-body from the knees up, centered against <Subject 3>, the camera at chest height. At the start she stands with her back three-quarters to the camera, head turned slightly, body coiled. At 00:00.400 she spins forward in one fast, powerful 360-degree turn: her very wide white-trimmed sleeves swing outward in large flowing arcs, the long red patterned ribbons on her head whip around in a red spiral, her pinkish-white bob flares outward, and the pink skirt and dark red sash swirl with momentum. At 00:01.400 she completes the turn and plants her feet, ending in a sharp, fierce stance facing the lens: one arm slashes horizontally to the side with the sleeve snapping straight, the other hand held near her chest, her grey-green eyes narrowed and fierce, mouth set. The sleeves, ribbons, and hair continue swinging and settle with weight over the next second while the camera receives a small jolt as she lands and then drifts slightly closer. From 00:02.600 to the end she holds the stance, breathing hard, shoulders rising and falling, the ribbons swaying to a stop, her fierce stare locked on the lens. Motion has strong weight and anticipation, crisp timing, and natural follow-through. There is no weapon, no text, no interface, no other character, and no change of outfit or background.
+
+overall_soundscape:
+Fast cloth whooshes of the sleeves during the spin, a firm foot stamp at 00:01.400, then heavy breathing.
+
+non_diegetic_music:
+A dark driving cinematic hybrid score with heavy taiko hits and distorted low bass, following the energy of <Audio 1>, <Audio 2>, and <Audio 3> without copying them.

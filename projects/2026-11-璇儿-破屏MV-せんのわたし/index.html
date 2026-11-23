@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>せんのわたし · 破屏</title>
+<style>
+  @font-face { font-family: "Shippori Mincho B1"; src: url("assets/fonts/ShipporiMinchoB1-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Shippori Mincho B1"; src: url("assets/fonts/ShipporiMinchoB1-ExtraBold.ttf"); font-weight: 600 800; }
+  @font-face { font-family: "Inter"; src: local("Inter"), local("Inter Regular"), local("Inter-Regular"); font-weight: 400; }
+  @font-face { font-family: "Inter"; src: local("Inter SemiBold"), local("Inter-SemiBold"); font-weight: 600; }
+  @font-face { font-family: "Noto Sans SC"; src: local("Noto Sans SC"), local("NotoSansSC-VF"); }
+  @font-face { font-family: "Cascadia Mono"; src: local("Cascadia Mono"), local("CascadiaMono"); }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; width: 1920px; height: 1080px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<canvas id="o" width="1920" height="1080" style="position:absolute;left:0;top:0"></canvas>
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+<script>window.addEventListener("error", (e) => { window.initError = window.initError || ("script error: " + e.message); });</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

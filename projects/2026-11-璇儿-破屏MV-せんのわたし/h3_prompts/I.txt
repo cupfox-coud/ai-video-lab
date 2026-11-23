@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is the anime girl whose identity comes from <Picture 1>, <Picture 2>, <Picture 3>, and <Picture 4>; <Picture 1> is a character sheet used only to define her design and is never shown as a sheet. She has a pinkish-white chin-length bob with a small ahoge, short triangular furry animal ears on the sides of her head with fluffy white fur edges and pink inner ears, grey-green eyes, a red-and-white sphere hair ornament with a red X cross pattern on top of her head, long red patterned ribbons hanging on the image-right side of her head, a grey-green kimono-style robe with very wide white-trimmed sleeves, a pink inner garment, and a dark red sash with a bow.
+<Subject 2> is the rendering style and character model shown in <Picture 5>, <Picture 6>, and <Picture 7>, which are frames from earlier shots of the same animation: clean, delicate 2D anime animation with fine lineart, soft cel shading, subtle gradients, and the same face proportions.
+<Subject 3> is the background: a bright clear blue sky with soft white clouds and warm sunlight, seen behind her.
+<Video 1> is a weak reference for the animation's motion quality and pacing.
+<Audio 1>, <Audio 2>, and <Audio 3> are weak references for the musical mood.
+
+summary:
+[reference generation + audio reference] Under a blue sky, <Subject 1> stands facing away, then turns her head over her shoulder to look back at the camera with a gentle smile as the wind moves her hair and ribbons. The look follows <Subject 2>; <Video 1> guides motion quality, and <Audio 1>, <Audio 2>, and <Audio 3> guide the mood.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - hairstyle, triangular furry ears, eye color, sphere ornament with red X, right-side red ribbons, robe colors, sleeves, and face design stay identical to the references.
+<Subject 2> (appears in [Shot 1]): fully_preserved - the same 2D anime rendering, lineart, shading, and face proportions are kept.
+<Subject 3> (appears in [Shot 1]): fully_preserved - the background stays as described with no added objects.
+<Video 1> (motion quality): weak_reference - only the smoothness and pacing of the animation are followed.
+<Audio 1>: weak_reference - only the general mood is followed.
+<Audio 2>: weak_reference - only the general texture is followed.
+<Audio 3>: weak_reference - only the general energy is followed.
+
+detailed_description:
+The target video is smooth, fluid 2D anime character animation matching <Subject 2>, with natural secondary motion in the hair, furry ears, sleeves, and ribbons.
+[Shot 1] A medium shot frames <Subject 1> from the waist up, slightly left of center, standing with her back three-quarters to the camera against <Subject 3>, a bright clear blue sky with soft white clouds and warm sunlight. A steady breeze blows from the right, lifting her pinkish-white bob, the long red patterned ribbons, and the very wide white-trimmed sleeves. The camera slowly dollies in. Around 00:01.000 she slowly turns her head over her shoulder toward the lens; her grey-green eyes find the camera at 00:02.000, and her face lights up with a gentle, warm smile, a soft blush on her cheeks. She holds the look over her shoulder, the wind continuing to move her hair and ribbons, sunlight rimming her ears and the red-and-white sphere ornament. From 00:03.800 to the end she closes her eyes softly while still smiling. There is no text, no interface, no other character, and no change of outfit.
+
+overall_soundscape:
+A gentle breeze and the soft rustle of fabric.
+
+non_diegetic_music:
+A warm, quiet resolution: a solo music-box melody resolving to a major chord over soft strings, following the mood of <Audio 1>, <Audio 2>, and <Audio 3> without copying them.

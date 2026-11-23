@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is the anime girl whose identity comes from <Picture 1>, <Picture 2>, <Picture 3>, and <Picture 4>; <Picture 1> is a character sheet used only to define her design and is never shown as a sheet. She has a pinkish-white chin-length bob with a small ahoge, short triangular furry animal ears on the sides of her head with fluffy white fur edges and pink inner ears, grey-green eyes, a red-and-white sphere hair ornament with a red X cross pattern on top of her head, long red patterned ribbons hanging on the image-right side of her head, a grey-green kimono-style robe with very wide white-trimmed sleeves, a pink inner garment, and a dark red sash with a bow.
+<Subject 2> is the rendering style and character model shown in <Picture 5>, <Picture 6>, and <Picture 7>, which are frames from earlier shots of the same animation: clean, delicate 2D anime animation with fine lineart, soft cel shading, subtle gradients, and the same face proportions.
+<Subject 3> is the environment shown in <Picture 8>, used as the setting and color reference: a silent snowfield at night under a deep blue sky, snow falling slowly, faint cold moonlight.
+<Audio 1>, <Audio 2>, and <Audio 3> are weak references for the musical mood.
+
+summary:
+[reference generation + audio reference] Alone in a snowfield at night, <Subject 1> sits hugging her knees in the falling snow, then slowly lifts her head toward the dark sky. The look follows <Subject 2>; <Audio 1>, <Audio 2>, and <Audio 3> guide the mood.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - hairstyle, short triangular furry ears, eye color, sphere ornament with red X, right-side red ribbons, robe colors, sleeves, and face design stay identical to the references.
+<Subject 2> (appears in [Shot 1]): fully_preserved - the same 2D anime rendering, lineart, shading, and face proportions are kept.
+<Subject 3> (appears in [Shot 1]): partially_preserved - the snowy landscape and cold palette follow <Picture 8>, shifted to night; the framing is new.
+<Audio 1>: weak_reference - only the general mood is followed.
+<Audio 2>: weak_reference - only the general texture is followed.
+<Audio 3>: weak_reference - only the general energy is followed.
+
+detailed_description:
+The target video is smooth, fluid 2D anime character animation matching <Subject 2>, with natural secondary motion in the hair, furry ears, sleeves, and ribbons.
+[Shot 1] A medium-wide shot at low height frames <Subject 1> sitting alone in deep snow, slightly right of center, knees pulled to her chest, arms wrapped around them, her face lowered and half hidden behind her knees. Snowflakes fall slowly across the frame and gather on her hair, ears, and shoulders; her faint white breath drifts in the cold air. The camera pushes in very slowly. At 00:02.200 her shoulders tremble once; at 00:03.000 she slowly raises her head and looks up at the dark sky, grey-green eyes glistening, lips slightly parted, her furry ears drooping, while a single snowflake lands on her cheek. The shot ends on her quiet, lonely upward gaze in cold blue moonlight. There is only one character, no weapon, no text, no interface, and no change of outfit.
+
+overall_soundscape:
+Near silence, the hush of falling snow, a faint wind, and one soft trembling breath.
+
+non_diegetic_music:
+A sparse, lonely solo piano with long reverb tails and a low cold pad, slow and fragile, following the mood of <Audio 1>, <Audio 2>, and <Audio 3> without copying them.

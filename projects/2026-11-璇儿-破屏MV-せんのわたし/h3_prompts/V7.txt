@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is the anime girl whose identity comes from <Picture 1>, <Picture 2>, <Picture 3>, and <Picture 4>; <Picture 1> is a character sheet used only to define her design and is never shown as a sheet. She has a pinkish-white chin-length bob with a small ahoge, short triangular furry animal ears on the sides of her head with fluffy white fur edges and pink inner ears, grey-green eyes, a red-and-white sphere hair ornament with a red X cross pattern on top of her head, long red patterned ribbons hanging on the image-right side of her head, a grey-green kimono-style robe with very wide white-trimmed sleeves, a pink inner garment, and a dark red sash with a bow.
+<Subject 2> is the rendering style and character model shown in <Picture 5>, <Picture 6>, and <Picture 7>, which are frames from earlier shots of the same animation: clean, delicate 2D anime animation with fine lineart, soft cel shading, subtle gradients, and the same face proportions.
+<Subject 3> is the environment shown in <Picture 8>, used as the sky and color reference: a vast bright blue sky with towering white clouds.
+<Audio 1>, <Audio 2>, and <Audio 3> are weak references for the musical mood.
+
+summary:
+[reference generation + audio reference] On a windswept grassy cliff high above a sea of clouds, in strong low golden sunlight, <Subject 1> stands with her back to the lens watching warm paper lanterns rise into the blue sky, then turns toward the lens with a gentle, moved smile and slowly closes her eyes as the wind lifts her ribbons and sleeves. The look follows <Subject 2>; <Audio 1>, <Audio 2>, and <Audio 3> guide the mood.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - hairstyle, short triangular furry ears, eye color, sphere ornament with red X, right-side red ribbons, robe colors, sleeves, and face design stay identical to the references.
+<Subject 2> (appears in [Shot 1]): fully_preserved - the same 2D anime rendering, lineart, shading, and face proportions are kept.
+<Subject 3> (appears in [Shot 1]): partially_preserved - the bright blue sky and clouds follow <Picture 8>; a grassy cliff edge, a sea of clouds below, rising lanterns, and low golden sunlight are added.
+<Audio 1>: weak_reference - only the general mood is followed.
+<Audio 2>: weak_reference - only the general texture is followed.
+<Audio 3>: weak_reference - only the general energy is followed.
+
+detailed_description:
+The target video is smooth, fluid 2D anime character animation matching <Subject 2>, with natural secondary motion in the hair, furry ears, sleeves, and ribbons, and rich cinematic lighting: a low golden sun behind her creates a strong warm rim light along her hair, ears, and sleeves, with soft lens flare and glowing dust in the air.
+[Shot 1] A medium-wide shot from slightly below frames <Subject 1> standing at the edge of a grassy cliff, slightly right of center, her back to the lens; beyond her a sea of white clouds stretches to the horizon under a deep blue sky, and dozens of small warm paper lanterns drift upward past her into the sky. Long grass and her wide sleeves ripple in a strong steady wind. The camera pushes in slowly and arcs a little to the left. At 00:01.600 she turns her head, then her shoulders, toward the lens; the golden sun flares behind her hair. At 00:02.800 she faces the lens fully: her grey-green eyes are glistening, and a gentle, moved smile spreads across her face. At 00:04.000 she slowly closes her eyes, still smiling, her face lifted slightly into the warm light, while the red ribbons and sleeves stream sideways in the wind and lanterns pass in soft focus in front of her. The shot ends on her serene smiling face in warm backlight. There is only one character, no weapon, no text, no interface, and no change of outfit.
+
+overall_soundscape:
+Strong wind over grass and cloth, a soft rustle of sleeves and ribbons, the faint paper whisper of rising lanterns, and one quiet breath.
+
+non_diegetic_music:
+A soaring, emotional orchestral swell with strings, choir pads, and warm piano that resolves into a gentle final chord, following the mood of <Audio 1>, <Audio 2>, and <Audio 3> without copying them.
