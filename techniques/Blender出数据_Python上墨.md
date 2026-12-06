@@ -86,7 +86,7 @@ img += (b4 * 0.55 + b5 * 0.45) * P['haze']                 # 两级 haze
 - **深度存 EXR**，Python 侧要能读：本机缺 `OpenEXR`，需要 `pip install OpenEXR`，或用 `cv2` 并设 `OPENCV_IO_ENABLE_OPENEXR=1`。
 - **线宽规则里的「背光一侧」要靠法线和光照方向判断**，不是靠深度。
 - **排线密度是审美调参**，没有上限——这是整套东西真正吃时间的地方。
-- **本机 ffmpeg 不稳**（见 `lessons/流程与环境.md`）：先存 PNG 序列，再用 NVENC 编码并完整解码校验。
+- **本机 ffmpeg 不稳**（见 `techniques/流程与环境_本机.md`）：先存 PNG 序列，再用 NVENC 编码并完整解码校验。
 
 ---
 

@@ -1,18 +1,38 @@
 # ai-video-lab · AI 视频制作经验库
 
-我们（cupfox-coud 与 Claude）用 AI 做视频的经验总库：**风格怎么来、流程怎么走、技术怎么实现、踩过哪些坑**。每做完一个项目就往这里补一份；看到别人的好做法，也蒸馏成能直接用的笔记放进 [`references/`](references/README.md)。
+用户（cupfox-coud）和 AI 一起做视频的总库。每做完一部片就存进来，记两样东西：**用户的口味**（喜欢什么、讨厌什么、怎么说）和**能复用的技术**。以后把这个仓库交给任何 AI，它都能先了解用户，再动手。
 
-单条动效的收藏与拆解收在姊妹库 [ai-effects-library](https://github.com/cupfox-coud/ai-effects-library)。做新项目找灵感时，也去那边的「效果索引」和「技法速查」里看看。
+单条动效的收藏与拆解在姊妹库 [ai-effects-library](https://github.com/cupfox-coud/ai-effects-library)。
 
 > **给 AI 的说明（先读这一段）**
-> 用户以后会直接把一个视频项目交给你。动手之前先做三件事：
-> 1. 读 [`lessons/用户审美与取向.md`](lessons/用户审美与取向.md)。这是用户反复否决、反复认可的东西，比任何技术都重要。
-> 2. 在下面的「技术索引」里找本次可能用到的技术，读对应的 `techniques/*.md`。每篇都写了原理、关键代码在哪个项目的哪个文件，以及坑。
-> 3. 需要具体实现时，直接看 `projects/<项目>/src`、`projects/<项目>/tools` 里的源码，可以照抄改造。
+> 1. 先读 [`AGENTS.md`](AGENTS.md)：仓库规矩，以及「把项目传上来」时的固定步骤。
+> 2. 再读 [`taste/README.md`](taste/README.md)：用户口味的一页画像，比任何技术都重要。动手前再扫一遍 [`taste/否决清单.md`](taste/否决清单.md)。
+> 3. 用户用大白话描述要求时，查 [`taste/词汇表.md`](taste/词汇表.md) 找对应的专业说法。
+> 4. 在下面「技术索引」里找可能用到的技术，读对应的 `techniques/*.md`；要具体实现就看 `projects/<项目>/` 里的源码。
+> 5. 要借别人的东西，先读 [`references/README.md`](references/README.md) 的**许可红线**。
 >
-> 第四件事：**要借别人的东西之前，先读 [`references/README.md`](references/README.md)**。里面是外部方案的蒸馏、选型速查和**许可红线**（哪些能商用、哪些要授权、哪些没开源只能学思路）。用户不懂技术，许可和成本要你替他把关。
->
-> 大文件（成片、H3 视频、帧序列、BGM）不在仓库里，项目 README 里写了它们在用户 Windows 主机上的路径。
+> 大文件（成片、生成视频、音乐）不在仓库里，项目 README 写了它们在用户 Windows 主机上的路径。
+
+## 目录结构
+
+```
+AGENTS.md            ← 仓库规矩 + 上传项目的固定步骤（AI 必读）
+README.md            ← 本文件：总索引
+taste/               ← 用户的口味（只写用户本人的判断）
+    README.md          一页画像：核心偏好、绝对不要
+    词汇表.md          用户的说法 ↔ 专业术语
+    认可清单.md        用户说「好」的做法
+    否决清单.md        用户说「不要」的做法（最重要）
+    工作方式.md        怎么跟用户合作
+techniques/          ← 我们自己会用的技术，一篇一个（客观做法、环境、流程）
+references/          ← 别人的做法蒸馏 + 许可红线
+projects/<YYYY-MM>-<角色或主题>-<类型>/
+    README.md          上半：用户的判断；下半：技术记录
+    src/ tools/ prompts/ images/ …
+templates/           ← 项目 README 模板
+```
+
+**口味和技术怎么分**：一句话离开用户本人还成立 → 技术，放 `techniques/`；不成立 → 口味，放 `taste/`。项目 README 两样都写，再分别提炼出去。详见 [AGENTS.md](AGENTS.md)。
 
 ## 技术索引
 
@@ -33,6 +53,8 @@
 | **确定性渲染与验收** | 画面是帧号的纯函数；静帧优先 + 分段渲染；六类机器闸；独立评审；两遍响度归一 | [代码视频_确定性渲染与验收](techniques/代码视频_确定性渲染与验收.md) | 2026-12 调研沉淀 |
 | **代码讲解片 HUD 版式** | 三联代码面板 + 引线标注 + 多轨时间轴 + 实时读数，讲「我们怎么做这条视频」 | [代码讲解片_HUD版式](techniques/代码讲解片_HUD版式.md) | 2026-12 调研沉淀 |
 | **Blender 出数据 · Python 上墨** | 3D 只导出 ID/法线/深度/光照，墨线排线光效全由 Python 画（外部方案，未开源） | [Blender出数据_Python上墨](techniques/Blender出数据_Python上墨.md) | 2026-12 调研沉淀 |
+| **开场 Intro 多媒介蒙太奇** | 15–20 秒角色开场：简报模板、节拍工具、3D 地面穿门、真实剪报、高潮、帧差质检 | [开场Intro_多媒介蒙太奇](techniques/开场Intro_多媒介蒙太奇.md) | AI群星榜 |
+| 流程与环境（本机） | 标准流程、本机坑（内存不稳、编码、代理）、Remotion 环境 | [流程与环境_本机](techniques/流程与环境_本机.md) | 跨项目 |
 
 ## 外部方案蒸馏（`references/`）
 
@@ -51,29 +73,11 @@
 | 日期 | 项目 | 风格关键词 | 时长 | 目录 |
 |---|---|---|---|---|
 | 2026-11 | 《千个我》せんのわたし：璇儿概念 MV | 破屏、桌面 UI、暗红与骨白、程序动画加 H3、镜中镜 | 1:59.56 | [projects/2026-11-璇儿-破屏MV-せんのわたし](projects/2026-11-璇儿-破屏MV-せんのわたし/) |
-
-## 目录结构
-
-```
-README.md            ← 本文件：总索引
-lessons/             ← 跨项目的经验：用户审美、流程、环境坑
-techniques/          ← 可复用的技术，一篇一个
-references/          ← 外部方案的蒸馏：别人的管线、开源工具、竞品画面形式、许可红线
-projects/<日期-角色-类型-名称>/
-    README.md        ← 项目复盘：做了什么、改了几版、为什么
-    src/ tools/      ← 完整源码（可直接复用）
-    h3_prompts/      ← 每个 H3 镜头的提示词
-    images/          ← 少量截帧和封面（仅供参考）
-    全片分镜.md 交付说明.md
-```
+| 2026-12 | 《AI群星榜》2026 大模型综合榜 TOP15 | 星空质感、多媒介蒙太奇、单峰情绪、真实档案感、角色专属开场 | 5:31.9 | [projects/2026-12-AI群星榜-排行榜视频](projects/2026-12-AI群星榜-排行榜视频/) |
 
 ## 新项目怎么加
 
-1. 新建 `projects/<YYYY-MM>-<角色>-<类型>-<名称>/`，放源码、提示词、复盘 README。
-2. 新技术写进 `techniques/`，已有技术有了新做法就在原文后面补「更新」。
-3. 用户新的偏好、新的否决理由写进 `lessons/用户审美与取向.md`。
-4. 调研了别人的方案写进 `references/`（先看 [references/README.md](references/README.md) 的结构和许可红线）。
-5. 在本 README 的对应表里各加一行。
+按 [AGENTS.md](AGENTS.md) 里「用户说『把 XX 项目传上去』时」的清单做。模板在 [templates/项目README模板.md](templates/项目README模板.md)。
 
 ## 贡献者
 

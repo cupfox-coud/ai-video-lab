@@ -366,5 +366,5 @@ python3 scripts/beat_lint.py remotion/beats.json audio/timestamps.json --shots �
 | 2 | 把 **rubric 七维评审 + 两轮评审**写进我们的审片流程 | 1 小时 | 审片从「感觉」变成「有分数、有帧号、有修改项」 |
 | 3 | 抽 **shotcraft 的 `data/` 5 张 + `typography/` 22 张**镜头卡，读 demo 源码，改造进我们的主面板 | 1–2 天 | 我们的数据镜头词汇从 1 种变十几种 |
 
-**注意本机特有的一条**：我们仓库 `lessons/流程与环境.md` 记着「主机内存不稳定，ffmpeg 会随机崩溃、写出坏块，甚至蓝屏；不用 libx264，一律先逐帧存 PNG 再用 NVENC 编码，最后完整解码校验」。
+**注意本机特有的一条**：我们仓库 `techniques/流程与环境_本机.md` 记着「主机内存不稳定，ffmpeg 会随机崩溃、写出坏块，甚至蓝屏；不用 libx264，一律先逐帧存 PNG 再用 NVENC 编码，最后完整解码校验」。
 所以上面这些 Remotion 流程在本机要改成：**渲 PNG/JPEG 序列（`npx remotion render --sequence`）→ ffmpeg + NVENC 编码 → 完整解码校验**，不要直接让 Remotion 出 h264 MP4。
