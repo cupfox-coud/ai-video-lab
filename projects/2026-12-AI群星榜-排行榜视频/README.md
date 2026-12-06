@@ -106,5 +106,6 @@
 - [`claude-intro/`](claude-intro/)：Claude 开场的结构、资产索引、人设文档、参考源码和工具。
 - [`gpt-intro/`](gpt-intro/)、[`gemini-intro/`](gemini-intro/)、[`muse-intro/`](muse-intro/)、[`minimax-intro/`](minimax-intro/)：各自的 README、人设文档、`code/`（Remotion 组件）和 `sound/`（节拍分析、音频包络、声轨、抠图脚本）。
 - [`final-cut/`](final-cut/)：成片总装 `FinalCut.tsx`、名次闪卡、主面板、片尾、封面组件，以及 `sound/` 里的整片声轨拼接脚本。
+- [`claude-title/`](claude-title/)：Claude 标题相关的复盘截帧（49 张中保留 9 张无角色画面的帧），见子目录 README。
 - 所有代码都依赖本机工程的素材和 `public/`，不能单独运行，只作参考。`audioEnv.json`（音频包络）未入库，用各开场 `sound/env_*.py` 重新生成。
 - 截帧和封面未入库（角色图部分是社区二创素材，仓库是公开的）。
